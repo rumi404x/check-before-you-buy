@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check Before You Buy · Solana token check</title>
+<meta name="description" content="Paste a Solana token address and get a plain-English risk card. Data by Coingecko API.">
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="top"><div class="wrap row"><div class="brand"><span class="dot"></span>Check Before You Buy</div><div class="by">Data by <b>Coingecko API</b></div></div></header>
+<main class="wrap">
+<section class="hero">
+  <h1>Is this Solana token safe to buy?</h1>
+  <p class="sub">Paste a token address. In seconds you get a simple risk card that explains every warning in plain English. No jargon, no predictions.</p>
+  <form id="f" class="search"><input id="q" placeholder="Paste a Solana token address (mint)…" autocomplete="off" spellcheck="false"><button>Check</button></form>
+  <div class="chips">Try: <button data-a="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</button><button data-a="JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">JUP</button><button id="try-new">A brand-new token</button></div>
+</section>
+<section id="result"></section>
+<section class="lists">
+  <div class="tabs"><button class="on" data-k="new">🆕 Brand-new tokens</button><button data-k="trending">🔥 Trending</button></div>
+  <p class="hint">Tap any token to check it. New tokens are where most rug pulls happen.</p>
+  <div id="pools" class="pools"></div>
+  <div class="attr">Data by Coingecko API</div>
+</section>
+<section class="how">
+  <h2>How it works</h2>
+  <p>Every check is a simple rule on real Coingecko onchain data for Solana. If Coingecko does not return a field for a token, that check is skipped. It is never guessed. Your address is only used to look up public data, and the API key stays on our server.</p>
+  <div class="tbl"><table><thead><tr><th>Check</th><th>Coingecko endpoint</th><th>Field</th></tr></thead><tbody id="how"></tbody></table></div>
+</section>
+<section class="disc"><b>Not financial advice.</b> These are rules-based signals from public data only. No predictions, no guarantees. A token can pass every check and still lose value. Always do your own research and only use money you can afford to lose.</section>
+</main>
+<footer class="wrap foot">Data by <b>Coingecko API</b> · Built on Solana for the Coingecko × Superteam Long Tail hackathon</footer>
+<script src="/app.js"></script></body></html>

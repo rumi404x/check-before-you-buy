@@ -1,0 +1,23 @@
+{
+  "name": "check-before-you-buy",
+  "version": "1.0.0",
+  "description": "Plain-English risk check for Solana tokens, powered by the Coingecko API (Long Tail hackathon, Consumer Apps track)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "screenshots": "node scripts/screenshots.js"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}
